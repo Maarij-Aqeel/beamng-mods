@@ -4,7 +4,7 @@ The small hatchback that half of Pakistan learned to drive in, as a free mod for
 
 ![Stock Mehran on the road](images/stock.jpg)
 
-**[Download version 1.0](../../../releases/download/mehran-v1.0/suzuki_mehran.zip)** (zip, 15 MB) · [What is in this version](../../../releases/tag/mehran-v1.0) · [All mods](../README.md)
+**[Download version 1.0.1](../../../releases/download/mehran-v1.0.1/suzuki_mehran.zip)** (zip, 15 MB) · [What is in this version](../../../releases/tag/mehran-v1.0.1) · [All mods](../README.md)
 
 ## Six versions
 
@@ -35,7 +35,7 @@ You can mix engines, gearboxes, bumpers, wheels and suspension in the parts menu
 
 ## How to install
 
-1. [Download `suzuki_mehran.zip`](../../../releases/download/mehran-v1.0/suzuki_mehran.zip). **Do not extract it.**
+1. [Download `suzuki_mehran.zip`](../../../releases/download/mehran-v1.0.1/suzuki_mehran.zip). **Do not extract it.**
 2. Start the BeamNG.drive launcher and click **Manage User Folder**, then **Open in Explorer**.
 3. If you see a folder named `current`, open it.
 4. Open the folder named `mods`. If there is none, create it.
